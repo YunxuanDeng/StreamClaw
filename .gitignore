@@ -1,0 +1,32 @@
+# ── Secrets & credentials ──────────────────────────────────────────────────
+config/openclaw.json
+config/openclaw.json.*
+config/workspace/config/secrets.json
+config/workspace/config/token_cache.json
+config/credentials/
+
+# ── Runtime / generated data (not source) ──────────────────────────────────
+config/agents/
+config/canvas/
+config/completions/
+config/cron/
+config/delivery-queue/
+config/devices/
+config/flows/
+config/identity/
+config/logs/
+config/memory/
+config/plugin-skills/
+config/subagents/
+config/tasks/
+config/tui/
+config/exec-approvals.json
+config/update-check.json
+
+# ── Installed plugins (reproducible via `openclaw plugins install`) ─────────
+config/npm/
+
+# ── OS junk ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
