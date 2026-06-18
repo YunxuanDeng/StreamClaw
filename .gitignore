@@ -22,6 +22,9 @@ config/tasks/
 config/tui/
 config/exec-approvals.json
 config/update-check.json
+config/discord/
+config/plugins/
+config/media/
 
 # ── Installed plugins (reproducible via `openclaw plugins install`) ─────────
 config/npm/

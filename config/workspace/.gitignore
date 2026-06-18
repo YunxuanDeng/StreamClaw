@@ -1,0 +1,24 @@
+# Secrets / auth tokens
+config/secrets.json
+config/token_cache.json
+config/xp_cookies.json
+
+# OpenClaw internal state
+.openclaw/
+
+# Node modules (if reinstalled later)
+node_modules/
+package-lock.json
+
+# Scraped data (transient)
+data/
+
+# Generated reports
+reports/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
