@@ -1,6 +1,6 @@
 # StreamClaw 🎬
 
-An [OpenClaw](https://openclaw.ai) AI agent specialized in **视频号 (WeChat Channels)** analytics, content strategy, and live e-commerce operations for the **姜波美食脱口秀** channel — 老北京旗人民俗美食文化 × 名厨传承 × 脱口秀娱乐带货.
+An [OpenClaw](https://openclaw.ai) AI agent specialized in **视频号 (WeChat Channels)** analytics, content strategy, and live e-commerce operations
 
 ---
 
@@ -146,7 +146,7 @@ CSV files for 选品 tasks use **UTF-8 with BOM** and CRLF line endings so Excel
 
 ---
 
-## Known Issues / Gotchas
+## Known Issues
 
 - **`exec` fails in subagent sessions** — symlink at `/root/.openclaw` causes path resolution issues. Always run `wx_api.js` / `xp_scraper.js` from the **main session**.
 - **Compass audience endpoint has no same-day data** — always use a prior date.
